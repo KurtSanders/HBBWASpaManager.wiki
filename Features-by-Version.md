@@ -18,3 +18,9 @@ Hubitat Package Manager (Supported)
   * spaStatus 'Message String' 
   * online ["Online","Offline"] 
   * updated_at (last poll timestamp and any error messages from the BWA cloud)
+
+#### v1.2.1 - Dec-05-2023
+
+  * Added missing checkLogLevel() for logging timeout.
+  * Added prefix 'Updated at:' to 'updated_at' timestamp attribute in Spa Parent Driver.
+  * Corrected Community WebLink in Spa Parent Driver.
