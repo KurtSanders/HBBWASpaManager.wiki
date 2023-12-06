@@ -2,6 +2,12 @@
 
 Hubitat Package Manager (Supported)
 
+#### v1.2.2 - Dec-06-2023
+
+Version 1.2.2 
+  * Bug Fix for logging timeout period.
+  * Added additional logging time-out periods
+
 #### v1.2.1 - Dec-05-2023
 
   * Added missing checkLogLevel() for logging timeout.
