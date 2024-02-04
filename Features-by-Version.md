@@ -1,12 +1,22 @@
 ## Change-log: Features by Version
 
-Hubitat Package Manager (Supported)
+Install using [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/) (HPM)
+
+#### v1.3.0 - Feb-06-2024
+* REQUIRES HPM v1.9.2 or higher for install.
+* This release has extensive changes to both application & drivers to catch/handle spa offline/disconnected conditions as best as possible.  The Balboa SPA WiFi controller can be very unstable and losses network connection to the BWA Cloud.  Refresh SPA parent driver and then check for an 'online' state in parent SPA driver to determine if the spa is 'online' before sending any events, like pump on, lights on, etc.  Re-check that the events have been changed in a refresh.
+* Added a 'speed' attribute to the spa switch driver(s) for selected spa devices, like pumps, etc that have a low or high capabilities in addition to a state of 'On/Off'.
+* Updated BWA Spa Manager code stream to use HE libraries and bundles. You must be on HPM v1.9.2 or higher to install successfully.
+
+---
 
 #### v1.2.2 - Dec-06-2023
 
 Version 1.2.2 
   * Bug Fix for logging timeout period.
   * Added additional logging time-out periods
+
+---
 
 #### v1.2.1 - Dec-05-2023
 
