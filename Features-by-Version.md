@@ -25,6 +25,8 @@ Version 1.2.2
   * Added prefix 'Updated at:' to 'updated_at' timestamp attribute in Spa Parent Driver.
   * Corrected Community WebLink in Spa Parent Driver.
 
+---
+
 #### V1.2.0 
 * Changed namespace to 'kurtsanders' in app and drivers
 * Moved hardcoded logging values in driver to UI preferences and added logging expire timeout logic.
