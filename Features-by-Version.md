@@ -14,7 +14,7 @@ Install using [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcom
 | Filename  | Type | Version  |  
 |---|---|---|
 | SanderSoft-Library.groovy | Library | Version 0.0.1 | 
-| BWA-Library.groovy | Library | Version 1.3.0 | 
+| BWA-Library.groovy | Library | Version 0.0.1 | 
 | HBBWASpaManager_App.groovy | Application | Version 1.3.1 | 
 | HBBWASpaManager_Parent_Device.groovy | Device Driver | Version 1.3.1 |
 | HBBWASpaManager_Switch_Device.groovy | Device Driver | Version 1.3.1 |
