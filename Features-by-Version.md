@@ -2,6 +2,26 @@
 
 Install using [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/) (HPM)
 
+#### v1.3.1 - Feb-13-2024
+* REQUIRES HPM v1.9.2 or higher for HPM install or update.
+* Added code for handling inital logging type and time values during new installation.
+* Added code for handling unexpected spa offline processing and resetting currentValue of pump switches and speed values.
+* Converted all state variables to immediate atomicState.
+* Converted realtime BWA http processing to the runIN background which will speed up UI during exit.
+* Added a new data attribute, 'spaTimeLocalDeltaMins', to the spa parent device which will calculate the delta mins between spa time and hub local time. This new data value can be used in a RM/WebCore piston to evaulate the delta time between the spa and local hub time and then use parent spa device command 'setSpaToLocalTime' to sync spa time to local hub time.
+* Added 'Pause' and 'Resume' button in app UI to allow user to temporarily stop & resume cloud polling."
+
+| Filename  | Type | Version  |  
+|---|---|---|
+| SanderSoft-Library.groovy | Library | Version 0.0.1 | 
+| BWA-Library.groovy | Library | Version 1.3.0 | 
+| HBBWASpaManager_App.groovy | Application | Version 1.3.1 | 
+| HBBWASpaManager_Parent_Device.groovy | Device Driver | Version 1.3.1 |
+| HBBWASpaManager_Switch_Device.groovy | Device Driver | Version 1.3.1 |
+| HBBWASpaManager_Thermostat_Device.groovy | Device Driver | Version 1.3.0 |
+
+---
+
 #### v1.3.0 - Feb-06-2024
 * REQUIRES HPM v1.9.2 or higher for install.
 * This release has extensive changes to both application & drivers to catch/handle spa offline/disconnected conditions as best as possible.  The Balboa SPA WiFi controller can be very unstable and losses network connection to the BWA Cloud.  Refresh SPA parent driver and then check for an 'online' state in parent SPA driver to determine if the spa is 'online' before sending any events, like pump on, lights on, etc.  Re-check that the events have been changed in a refresh.
