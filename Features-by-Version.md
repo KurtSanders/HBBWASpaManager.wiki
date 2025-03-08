@@ -2,6 +2,32 @@
 
 Install using [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/) (HPM)
 
+#### v2.0.1 - Mar-07-2025
+* REQUIRES HPM v1.9.2 or higher for HPM install or update.
+* Added additional code for handling initial logging type and time values during installation.
+* Added additional code for handling unexpected spa offline processing and resetting currentValue of pump switches and speed values.
+
+#### Cloud Control 
+
+| Filename  | Type | Version  |  
+|---|---|---|
+| [SanderSoft-Library.groovy](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/libraries/SanderSoft-Library.groovy) | Library | Version 0.0.5 | 
+| BWA-Library.groovy | Library | Version 0.0.4 | 
+| HBBWASpaManager_App.groovy | Application | Version 2.0.1 | 
+| HBBWASpaManager_Parent_Device.groovy | Device Driver | Version 2.0.1 |
+| HBBWASpaManager_Switch_Device.groovy | Device Driver | Version 2.0.1 |
+| HBBWASpaManager_Thermostat_Device.groovy | Device Driver | Version 2.0.1 |
+
+#### Local TCP Control 
+
+| Filename  | Type | Version  |  
+|---|---|---|
+| [SanderSoft-Library.groovy](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/libraries/SanderSoft-Library.groovy) | Library | Version 0.0.5 | 
+| Balboa-Hot-Tub-API-Library.groovy | Library | Version 0.0.1 | 
+| Balboa Hot Tub Local Driver.groovy | Device Driver | Version 0.0.1 |
+
+---
+
 #### v1.3.1 - Feb-13-2024
 * REQUIRES HPM v1.9.2 or higher for HPM install or update.
 * Added code for handling inital logging type and time values during new installation.
