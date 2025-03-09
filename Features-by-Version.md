@@ -1,6 +1,22 @@
 ## Change-log: Features by Version
 
 Install using [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/) (HPM)
+#### v2.0.2 - Mar-09-2025
+* REQUIRES HPM v1.9.2 or higher for HPM install or update.
+* Added additional code for handling unexpected corruption of authentication data
+
+#### Cloud Control 
+
+| Filename  | Type | Version  |  
+|---|---|---|
+| [SanderSoft-Library.groovy](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/libraries/SanderSoft-Library.groovy) | Library | Version 0.0.5 | 
+| BWA-Library.groovy | Library | Version 0.0.4 | 
+| HBBWASpaManager_App.groovy | Application | Version 2.0.1 | 
+| HBBWASpaManager_Parent_Device.groovy | Device Driver | Version 2.0.1 |
+| HBBWASpaManager_Switch_Device.groovy | Device Driver | Version 2.0.1 |
+| HBBWASpaManager_Thermostat_Device.groovy | Device Driver | Version 2.0.1 |
+
+---
 
 #### v2.0.1 - Mar-07-2025
 * REQUIRES HPM v1.9.2 or higher for HPM install or update.
