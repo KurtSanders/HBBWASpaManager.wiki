@@ -1,9 +1,20 @@
 ## Change-log: Features by Version
 
 Install using [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/) (HPM)
-#### v2.0.2 - Mar-09-2025
+#### v2.0.2 - Mar-26-2025
 * REQUIRES HPM v1.9.2 or higher for HPM install or update.
-* Added additional code for handling unexpected corruption of authentication data
+* Added additional code for handling unexpected corruption of authentication data.
+
+#### Local TCP Control
+| Filename  | Type | Version  |  
+|---|---|---|
+| BWA Spa Manager App - Local.groovy | App | Version 0.0.4 |
+| Balboa Hot Tub Local Driver.groovy | Parent Device Driver | Version 0.0.4 |
+| Balboa Hot Tub Local Child Switch.groovy | Child Device Driver | Version 0.0.4 |
+| Balboa-Hot-Tub-API-Library.groovy | App Library | Version 0.0.4 | 
+| [SanderSoft-Library.groovy](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/libraries/SanderSoft-Library.groovy) | Main Library | Version 0.0.5 | 
+
+---
 
 #### Cloud Control 
 
