@@ -12,7 +12,7 @@ Install using [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcom
 | Balboa Hot Tub Local Driver.groovy | Parent Device Driver | Version 1.0.0 |
 | Balboa Hot Tub Local Child Switch.groovy | Child Device Driver | Version 1.0.0 |
 | Balboa-Hot-Tub-API-Library.groovy | App Library | Version 1.0.0 | 
-| [SanderSoft-Library.groovy](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/libraries/SanderSoft-Library.groovy) | Main Library | Version 0.0.6 | 
+| [SanderSoft-Library.groovy](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/libraries/SanderSoft-Library.groovy) | Main Library | Version 0.0.7 | 
 
 ---
 
