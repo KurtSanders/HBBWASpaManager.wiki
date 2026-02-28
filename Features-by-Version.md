@@ -1,8 +1,23 @@
 ## Change-log: Features by Version
 
 Install using [Hubitat Package Manager](https://hubitatpackagemanager.hubitatcommunity.com/) (HPM)
+#### v2.0.0 - Feb-28-2026
+* REQUIRES HPM v1.9.7 or higher for HPM install or update.
+* Several device driver bug fixes provided by kenrok1.
+* Added 2 new parent driver commands 'cyclePump' and 'createChildDevices' to create/control pumps and lights by kenrok1.
+
+#### Local TCP Control
+| Filename  | Type | Version  |  
+|---|---|---|
+| BWA Spa Manager App - Local.groovy | App | Version 1.0.0 |
+| Balboa Hot Tub Local Driver.groovy | Parent Device Driver | Version 2.0.0 :new: |
+| Balboa Hot Tub Local Child Switch.groovy | Child Device Driver | Version 2.0.0 :new: |
+| Balboa-Hot-Tub-API-Library.groovy | App Library | Version 1.0.0 | 
+| [SanderSoft-Library.groovy](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/libraries/SanderSoft-Library.groovy) | Main Library | Version 0.0.7 | 
+
+---
+
 #### v1.0.0 - Nov-24-2025
-* REQUIRES HPM v1.9.2 or higher for HPM install or update.
 * Added additional code for handling unexpected corruption of authentication data.
 
 #### Local TCP Control
