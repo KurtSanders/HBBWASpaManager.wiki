@@ -2,7 +2,7 @@
 
 #### v2.2.0 - May-27-2026
 * REQUIRES HPM v1.9.11 or higher for HPM install or update.
-* Added a spa panel that refreshes 5 seconds after a temperature setpoint change.
+* Added a spa panel auto-refresh 5 seconds after a temperature setpoint change.
 
 #### Local TCP Control
 | Filename  | Type | Version  |  
