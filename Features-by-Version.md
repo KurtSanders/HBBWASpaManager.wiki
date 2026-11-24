@@ -1,7 +1,21 @@
-## Change-log: Features by Version
+## Changelog: Features by Version
 
-#### v2.2.0 - May-27-2026
-* REQUIRES HPM v1.9.11 or higher for HPM install or update.
+#### v2.2.0 - Nov-24-2026
+* REQUIRES HPM v1.9.11 or higher for HPM installation or update.
+
+#### Local TCP Control
+| Filename  | Type | Version  |  
+|---|---|---|
+| BWA Spa Manager App - Local.groovy | App | Version 2.2.0 |
+| Balboa Hot Tub Local Driver.groovy | Parent Device Driver | Version 2.2.0 |
+| Balboa Hot Tub Local Child Switch.groovy | Child Device Driver | Version 2.2.0|
+| Balboa-Hot-Tub-API-Library.groovy | App Library | Version 0.1/0 | 
+| [SanderSoft-Library.groovy](https://raw.githubusercontent.com/KurtSanders/HubitatPackages/master/resources/libraries/SanderSoft-Library.groovy) | Main Library | Version 0.0.7 | 
+
+---
+
+#### v2.1.0 - May-27-2026
+* REQUIRES HPM v1.9.11 or higher for HPM installation or update.
 * Added a spa panel auto-refresh 5 seconds after a temperature setpoint change.
 
 #### Local TCP Control
